@@ -23,8 +23,11 @@ Ans: we have to set **pre deployment approval** condition for QA & Prod env.
 
 1) What are different artifacts you need to create - name of the artifacts and its purpose
 Ans: 
-$schema : specify the location of the JSON schema file. the location file describe the properties that are available within a template.
-contentVersion: 
+$**schema** : specify the location of the JSON schema file. the location file describe the properties that are available within a template.
+**contentVersion**: Specifies the version of template
+resources: Contains the resources you want to deploy or update.
+**Parameter**: to make template reusable we can use parameter and can take parameter value as input.
+**Variables**: 
 
 2) List the tools you will to create and store the ARM templates.
 
