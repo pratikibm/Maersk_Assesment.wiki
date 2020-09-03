@@ -25,13 +25,19 @@ Ans: we have to set **pre deployment approval** condition for QA & Prod env.
 Ans: 
 $**schema** : specify the location of the JSON schema file. the location file describe the properties that are available within a template.
 **contentVersion**: Specifies the version of template
-resources: Contains the resources you want to deploy or update.
+**resources**: Contains the resources you want to deploy or update.
 **Parameter**: to make template reusable we can use parameter and can take parameter value as input.
-**Variables**: 
+**Variables**: Simplifies template by enabling you to write an expression once and reuse it throughout the template. 
+**Output**: outputs to return values from the template like virtual machine name etc.
+we can have parameter in same json file or can have separate parameter.json file. 
 
 2) List the tools you will to create and store the ARM templates.
+ Can use VS Code, visual studio as IDE for ARM template. 
+ Source control repository: Azure Git repo
+ Azure DevOps for CICD of ARM template deployment  
 
 3) Explain the process and steps to create automated deployment pipeline. 
+  
 4) Create a sample ARM template you will use to deploy a Windows VM of any size.
 
 {
