@@ -37,7 +37,8 @@ we can have parameter in same json file or can have separate parameter.json file
 2) List the tools you will to create and store the ARM templates.
  Can use VS Code, visual studio as IDE for ARM template. 
  Source control repository: Azure Git repo
- Azure DevOps for CICD of ARM template deployment  
+ Azure DevOps for CICD of ARM template deployment 
+ Storage account if using link template. 
 
 3) Explain the process and steps to create automated deployment pipeline. 
 
