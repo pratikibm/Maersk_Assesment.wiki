@@ -24,6 +24,7 @@ Ans: we have to set **pre deployment approval** condition for QA & Prod env.
 1) What are different artifacts you need to create - name of the artifacts and its purpose
 
 2) List the tools you will to create and store the ARM templates.
+
 3) Explain the process and steps to create automated deployment pipeline. 
 4) Create a sample ARM template you will use to deploy a Windows VM of any size.
 
@@ -253,3 +254,24 @@ Ans: we have to set **pre deployment approval** condition for QA & Prod env.
   }
 }
 5) Explain how will you access the password stored in Key Vault and use it as Admin Password in the VM ARM template.
+
+==============================================================================
+1) The middle layer should be implemented as Microservices using Azure AKS
+2) The middle layer API should be deployed as containerized application images
+3) The container images will use Azure Container Repository (ACR) as the private image repository
+4) The CI/CD pipelines for microservices should be implemented using Azure DevOps services.
+5) The Azure DevOps should be able to access ACR and download the container images for microservices deployment
+6) The image should be deployed as templates such as <image_name>:<build_id>
+
+Explain the DevOps configuration and steps in detail for above requirements
+
+**steps**:
+1) In CI pipeline we have to create docker container image when there is new commit in respective branch. 
+2) create ACR service connection so pipeline can connect to registry and can push pull images. 
+3) Build steps 
+  1. Build image (have to provide tag while building image **Build.BuildId** 
+  2. Push image to ACR 
+4) CD pipeline
+  1. Kubernetes plugin should use for deployment and image pushed in last step will be use for AKS deployment. 
+
+ 
