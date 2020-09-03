@@ -1,5 +1,6 @@
 Welcome to the Maersk_Assesment wiki!
-Q1) 
+
+**Q1)** 
 1) The build should trigger as soon as anyone in the dev team checks in code to master branch.
 Ans: In order to set automatic build trigger on master branch In **CI pipeline have to enable continuous integration trigger for master branch**.  
 
