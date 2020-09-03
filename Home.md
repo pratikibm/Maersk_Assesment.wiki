@@ -23,6 +23,9 @@ Ans: we have to set **pre deployment approval** condition for QA & Prod env.
 
 1) What are different artifacts you need to create - name of the artifacts and its purpose
 Ans: 
+Artifacts: **azuredeploy.json , parameter.json**
+
+azuredeploy.json contend as below  
 $**schema** : specify the location of the JSON schema file. the location file describe the properties that are available within a template.
 **contentVersion**: Specifies the version of template
 **resources**: Contains the resources you want to deploy or update.
@@ -37,6 +40,7 @@ we can have parameter in same json file or can have separate parameter.json file
  Azure DevOps for CICD of ARM template deployment  
 
 3) Explain the process and steps to create automated deployment pipeline. 
+
   
 4) Create a sample ARM template you will use to deploy a Windows VM of any size.
 
