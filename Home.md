@@ -49,7 +49,7 @@ we can have parameter in same json file or can have separate parameter.json file
 
   
 4) Create a sample ARM template you will use to deploy a Windows VM of any size.
-
+https://github.com/pratikibm/Maersk_Assesment.git  check code on repo.
 
 5) Explain how will you access the password stored in Key Vault and use it as Admin Password in the VM ARM template.
 by passing adminPassword as parameter:
