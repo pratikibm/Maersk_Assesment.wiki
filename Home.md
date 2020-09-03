@@ -41,6 +41,11 @@ we can have parameter in same json file or can have separate parameter.json file
  Storage account if using link template. 
 
 3) Explain the process and steps to create automated deployment pipeline. 
+  steps:
+   1.set up Azure git repo in Azure DevOps project and push ARM template artifact azuredeploy.json & parameter.json
+   2.CI pipeline will save artifact to azure DevOps storage 
+   3. CD pipeline contains ARM template deployment plugin in which have to pass path of azuredeploy.json template & parameter file if we have that.Also need to provide subscription resource group name in which deployment need to perform. 
+
 
   
 4) Create a sample ARM template you will use to deploy a Windows VM of any size.
@@ -56,11 +61,13 @@ we can have parameter in same json file or can have separate parameter.json file
       }
     },
     "adminPassword": {
-      "type": "securestring",
-      "metadata": {
-        "description": "Password for the Virtual Machine."
-      }
-    },
+    "reference": {
+        "keyVault": {
+        "id": "/subscriptions/<SubscriptionID>/resourceGroups/mykeyvaultdeploymentrg/providers/Microsoft.KeyVault/vaults/<KeyVaultName>"
+        },
+        "secretName": "vmAdminPassword"
+    }
+},
     "dnsLabelPrefix": {
       "type": "string",
       "metadata": {
@@ -271,6 +278,15 @@ we can have parameter in same json file or can have separate parameter.json file
   }
 }
 5) Explain how will you access the password stored in Key Vault and use it as Admin Password in the VM ARM template.
+by passing adminPassword as parameter:
+"adminPassword": {
+    "reference": {
+        "keyVault": {
+        "id": "/subscriptions/<SubscriptionID>/resourceGroups/mykeyvaultdeploymentrg/providers/Microsoft.KeyVault/vaults/<KeyVaultName>"
+        },
+        "secretName": "vmAdminPassword"
+    }
+}
 
 ==============================================================================
 1) The middle layer should be implemented as Microservices using Azure AKS
